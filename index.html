@@ -130,6 +130,42 @@ ul,ol{margin:0;padding:0;list-style:none}
 .pack-note{margin-top:16px;font-size:13px;color:var(--muted);line-height:1.8}
 .pack-note b{color:var(--ink);font-weight:600}
 
+/* ---------- egypt entry offer ---------- */
+.eg{padding:30px 0 6px}
+.eg__card{background:linear-gradient(180deg,rgba(228,87,46,.08),rgba(228,87,46,.02));
+  border:1px solid rgba(228,87,46,.3);border-radius:20px;padding:22px 18px 20px}
+.eg__badge{display:inline-flex;align-items:center;gap:7px;background:var(--accent);color:#fff;
+  font-size:11.5px;font-weight:600;padding:4px 12px;border-radius:999px;letter-spacing:.01em}
+.eg__title{margin-top:12px;font-size:clamp(21px,5.4vw,32px);letter-spacing:-.7px}
+.eg__sub{margin-top:10px;font-size:14.5px;color:#4A4A41;max-width:52ch;line-height:1.8}
+.eg__list{display:grid;gap:11px;margin-top:20px}
+.eg__item{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:3px 12px;
+  background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 15px 13px}
+.eg__name{font-size:16px;font-weight:700;color:var(--ink);letter-spacing:-.2px}
+.eg__price{display:inline-flex;align-items:baseline;gap:5px;color:var(--accent);white-space:nowrap}
+.eg__amount{font-size:30px;font-weight:700;letter-spacing:-.8px;line-height:1.1}
+.eg__cur{font-size:13px;font-weight:600;color:#7A6A62}
+.eg__meta{grid-column:1 / -1;font-size:12.5px;color:var(--muted);line-height:1.75}
+.eg__meta b{color:var(--ink);font-weight:600}
+.eg__note{margin-top:16px;font-size:12.5px;color:#5A5A50;line-height:1.85;max-width:76ch}
+.eg__note b{color:var(--ink);font-weight:600}
+.eg__nw{white-space:nowrap}
+.eg__foot{display:grid;gap:10px;margin-top:18px}
+.eg__link{font-size:13px;font-weight:600;color:var(--ink);text-align:center;
+  text-decoration:underline;text-decoration-color:rgba(228,87,46,.45);text-underline-offset:3px}
+@media (min-width:760px){
+  .eg{padding:44px 0 8px}
+  .eg__card{padding:30px 30px 26px}
+  .eg__sub{font-size:15.5px}
+}
+@media (min-width:900px){
+  .eg__list{grid-template-columns:repeat(3,1fr);gap:14px}
+  .eg__item{padding:16px 16px 15px}
+  .eg__amount{font-size:32px}
+  .eg__foot{grid-template-columns:auto auto;justify-content:start;align-items:center;gap:18px}
+  .eg__foot .btn{width:auto}
+}
+
 /* ---------- gallery ---------- */
 .gal{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
 .shot{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);
@@ -242,6 +278,7 @@ ul,ol{margin:0;padding:0;list-style:none}
       </span>
     </a>
     <nav class="top__nav" aria-label="أقسام الصفحة">
+      <a href="#egypt">عرض مصر</a>
       <a href="#packs">الباقات</a>
       <a href="#work">الأعمال</a>
       <a href="#how">طريقة الشغل</a>
@@ -273,6 +310,43 @@ ul,ol{margin:0;padding:0;list-style:none}
         <li>عربي ١٠٠٪ و RTL</li>
         <li>دفع بالجنيه أو بالدولار</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="eg" id="egypt">
+    <div class="wrap">
+      <div class="eg__card">
+        <span class="eg__badge">سعر دخول · أول عملاء</span>
+        <h2 class="eg__title">عرض السوق المصري —&nbsp;سعر دخول لأول عملاء</h2>
+        <p class="eg__sub">منيو رقمي، صفحة هبوط، أو متجر سلة بسعر دخول واضح وتسليم سريع، مخصص للمشاريع الصغيرة في مصر.</p>
+
+        <ul class="eg__list">
+          <li class="eg__item">
+            <span class="eg__name">منيو رقمي + QR</span>
+            <span class="eg__price"><span class="eg__amount num">٣٥٠</span><span class="eg__cur">جنيه</span></span>
+            <span class="eg__meta">منيو أونلاين بصور الأصناف والأسعار، وكود QR جاهز للطباعة على الترابيزات والمنيو. <b>التسليم: ٢٤–٤٨ ساعة.</b></span>
+          </li>
+          <li class="eg__item">
+            <span class="eg__name">صفحة هبوط</span>
+            <span class="eg__price"><span class="eg__amount num">٥٠٠</span><span class="eg__cur">جنيه</span></span>
+            <span class="eg__meta">صفحة واحدة عربي RTL فيها الخدمات والأسعار وزر واتساب، جاهزة تنشرها وتبعت لينكها للعملاء.</span>
+          </li>
+          <li class="eg__item">
+            <span class="eg__name">متجر سلة</span>
+            <span class="eg__price"><span class="eg__amount num">١٢٠٠</span><span class="eg__cur">جنيه</span></span>
+            <span class="eg__meta">واجهة متجر وتصنيفات وصفحات منتجات وسلة وصفحة دفع جاهزة على سلة.</span>
+          </li>
+        </ul>
+
+        <p class="eg__note">
+          الأسعار دي للمشاريع الصغيرة في مصر. والباقات الكبيرة <span class="eg__nw">(<span class="num">٣٥٠٠</span> / <span class="num">٦٠٠٠</span> / <span class="num">٢٥٠٠</span> جنيه)</span> للمشاريع اللي محتاجة شغل أوسع: هوية كاملة أو متجر بشغل أكتر. الاتنين متاحين على الصفحة، وبتختار اللي يناسب حجم مشروعك.
+        </p>
+
+        <div class="eg__foot">
+          <a class="btn btn--acc" href="https://wa.me/201203294647?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%A8%D8%AF%D8%A3%20%D8%A8%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%B3%D9%88%D9%82%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%20%28%D8%B3%D8%B9%D8%B1%20%D8%A7%D9%84%D8%AF%D8%AE%D9%88%D9%84%29.%20%D8%A7%D9%84%D9%84%D9%8A%20%D8%AA%D9%87%D9%85%D9%86%D9%8A%3A%20" target="_blank" rel="noopener">اطلب بسعر الدخول</a>
+          <a class="eg__link" href="#packs">شوف الباقات الكبيرة</a>
+        </div>
+      </div>
     </div>
   </section>
 
